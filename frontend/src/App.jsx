@@ -20,8 +20,8 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000/api";
-const WS = "ws://127.0.0.1:8000/ws";
+const API = "https://krikbuzz-live-backend-le79.onrender.com/api";
+const WS = "wss://krikbuzz-live-backend-le79.onrender.com/ws";
 
 function App() {
   const [activeTab, setActiveTab] = useState("Home");
